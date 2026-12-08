@@ -1,0 +1,17 @@
+{
+  "lots": [
+    {"id":"board-16","kind":"source"},
+    {"id":"board-17","kind":"source"},
+    {"id":"panels-6","kind":"produced"},
+    {"id":"crates-2","kind":"produced"},
+    {"id":"stand-4","kind":"produced"}
+  ],
+  "transformations": [
+    {"id":"saw-14","inputs":["board-16"],"outputs":["panels-6"]},
+    {"id":"assembly-9","inputs":["panels-6","board-17"],"outputs":["crates-2"]}
+  ],
+  "dispatches": [
+    {"id":"pickup-27","lot":"crates-2"},
+    {"id":"pickup-28","lot":"crate-unknown"}
+  ]
+}
